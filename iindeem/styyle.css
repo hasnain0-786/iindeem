@@ -1,0 +1,175 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    height: 10vh;
+    width: 100%;
+    background-color: gray;
+    display: flex;
+flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+ul{
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+}
+ul li a{
+    padding: 1rem;
+box-sizing: border-box;
+text-decoration: none;
+color: red;
+}
+ul li a:hover{
+    color: chartreuse;
+}
+
+.logo{
+    font-family: "Playwrite AU QLD", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+
+    /* background-color: greenyellow; */
+c
+}
+button:hover{
+    background-color: yellowgreen;
+    
+}
+button a{
+    text-decoration: none;
+}
+button{
+    border-radius: 2rem;
+    padding: 1rem;
+}
+.back{
+    background-image: url(../media/new\ york.jpg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+flex-basis: 50%;
+height: auto;
+
+}
+@media(max-width 425px:) {
+    .back{
+        flex-basis: auto;
+        height: auto;
+        flex-direction: column;
+    }
+}
+
+.ji{
+    text-align: center;
+    padding: 7rem;
+    box-sizing: border-box;
+    font-size: 1rem;
+    font-family: "Playwrite AU QLD", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+@media(max-width 320px:) {
+    .ji{
+        flex-basis: auto;
+height: auto;
+    }
+}
+#w{
+    color: whitesmoke;
+    font-size: 2rem;
+    box-sizing: border-box;
+}
+#e{
+    height: 10vh;
+    flex-basis: 15%;
+    justify-items: center;
+}
+#a{
+    flex-basis: auto;
+    height: auto;
+}
+#q{
+    height: 10vh;
+    flex-basis: 15%;
+}
+#s{
+    height: 10vh;
+    flex-basis: 15%;
+}
+#x{
+      height: 10vh;
+    flex-basis: 15%;
+}
+.main1{
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-direction: row;
+    /* justify-content: space-evenly; */
+    margin: 3rem;
+
+}
+.main2{
+    background-color: gray;
+    height: auto;
+    flex-basis: auto;
+    padding: 1rem;
+    box-sizing: border-box;
+    margin: 1rem;
+}
+@media(max-width:768px){
+    .main1{
+        height: auto;
+        flex-basis: auto;
+        flex-direction: column;
+    }
+}
+.main3{
+   background-color: gray;
+    height: 70vh;
+    flex-basis: auto;
+    padding: 1rem;
+    box-sizing: border-box;
+    margin: 1rem; 
+}
+@media(max-height: 1024px){
+    .main3{
+        height: auto;
+        flex-direction: column;
+    }
+}
+.main4{
+    background-color: gray;
+    height: auto;
+    flex-basis: auto;
+    padding: 0.5rem;
+    box-sizing: border-box;
+    margin: 1rem;
+}
+@media(max-width: 320px){
+    .main4{
+        height: auto;
+        flex-basis: auto;
+        flex-direction: column;
+    }
+}
+.iman{
+    background-color: gray;
+    height: auto;
+    flex-basis: auto;
+    padding: 1rem;
+    box-sizing: border-box;
+    margin: 1rem;
+}
+@media(max-heigth: 320px){
+    .iman{
+        height: auto;
+        flex-direction: column;
+    }
+}
+
